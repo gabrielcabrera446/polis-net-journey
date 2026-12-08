@@ -3,3 +3,39 @@ course = "mooc-programming-26"
 [exercises.part04-02_line]
 id = 306351
 checksum = "8f3e2a6d3b05017ddb353b9dd30e2916"
+
+[exercises.part04-03_box_of_hashes]
+id = 306388
+checksum = "e2344900b9027bdeaf682e8317c05541"
+
+[exercises.part04-04_square_of_hashes]
+id = 306382
+checksum = "d9d8d94bed3d8fbbafa457dc3269c51a"
+
+[exercises.part04-05_square]
+id = 306358
+checksum = "1a9fdf76cc976fff65d9d3a00fa628ce"
+
+[exercises.part04-06_triangle]
+id = 306367
+checksum = "0504289dc919e12378bec88f1e9f6b29"
+
+[exercises.part04-07_shape]
+id = 306381
+checksum = "1d7b0fcc5dfca98367f4d35c00dabbe1"
+
+[exercises.part04-08_spruce]
+id = 306363
+checksum = "0d85eb4acfc6e0188f644070453938cc"
+
+[exercises.part04-09_greatest_number]
+id = 306378
+checksum = "0147b6c047ecd9ad57093aa7ec4cf7c4"
+
+[exercises.part04-10_same_characters]
+id = 306387
+checksum = "c04232a3b25b64d7ff41bfc4c06c0642"
+
+[exercises.part04-11_first_second_last]
+id = 306369
+checksum = "cd0025ff4dd5398dac11a58c46e114ad"
