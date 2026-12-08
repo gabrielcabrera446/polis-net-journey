@@ -4,7 +4,7 @@ def squared(text,number):
     while index > 0:
         c = number
         word = ""
-        while c >= len(text):
+        while c >= len(aux1):
             word = word + aux1
             c-=len(aux1)
             if aux1!=text:

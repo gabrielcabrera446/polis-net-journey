@@ -1,4 +1,45 @@
+# Variables de entorno y secretos (cero credenciales en Git — Regla 3)
 .env
+.env.*
+!.env.example
+*secret*
+*credentials*
+
+# Llaves SSH, API keys OCI y Oracle Wallets (ADB 26ai / OCI Always Free)
+.oci/
+*.pem
+*.key
+*.ppk
+*.p12
+*.pfx
+*.jks
+*wallet*/
+Wallet_*.zip
+cwallet.sso
+ewallet.*
+tnsnames.ora
+sqlnet.ora
+ojdbc.properties
+id_rsa*
+id_ed25519*
+
+# Subproyecto físico (por si se mueve o copia algo por error)
+Gimnasio/
+
+# Entornos virtuales, cachés y artefactos de Python / Testing / Linting
 .venv/
+.venv-*/
+venv/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Sistema operativo y editores
 .DS_Store
+.AppleDouble
+.LSOverride
+
