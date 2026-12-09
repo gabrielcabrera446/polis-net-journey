@@ -39,3 +39,35 @@ checksum = "c04232a3b25b64d7ff41bfc4c06c0642"
 [exercises.part04-11_first_second_last]
 id = 306369
 checksum = "cd0025ff4dd5398dac11a58c46e114ad"
+
+[exercises.part04-12_change_value_of_item]
+id = 306379
+checksum = "f132e43b40eb73c19903861d29d1ad88"
+
+[exercises.part04-13_add_items_to_list]
+id = 306386
+checksum = "a8a3ff41e825a3c0e2e37e8211147da5"
+
+[exercises.part04-14_addition_and_removal]
+id = 306360
+checksum = "eadc8c732eceae6d18e5d3b59baeabfc"
+
+[exercises.part04-15_same_word_twice]
+id = 306368
+checksum = "fe47d1a7f039e320ab31315b54f41e25"
+
+[exercises.part04-16_list_twice]
+id = 306357
+checksum = "a5b8cd167834ad1a40afde3cc49771ae"
+
+[exercises.part04-17_length_of_list]
+id = 306353
+checksum = "93f01fb86508df8e1593faf8f75ddb75"
+
+[exercises.part04-18_mean]
+id = 306364
+checksum = "f0466f1991de9c3db00789f82b9a1c17"
+
+[exercises.part04-19_range_of_list]
+id = 306362
+checksum = "9bb5bd6457e892061b0e7f240cbf976e"

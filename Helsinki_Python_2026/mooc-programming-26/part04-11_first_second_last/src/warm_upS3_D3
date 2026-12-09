@@ -1,0 +1,8 @@
+def second_word (sentence):
+    pos = sentence.find(" ")
+    sentence = sentence[pos+1:]
+    word = ""
+    i=0
+    while True:
+        if i>=len(sentence) or sentence[i] == " ":
+            word += sentence[i]
