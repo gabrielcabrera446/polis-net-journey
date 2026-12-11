@@ -83,3 +83,47 @@ checksum = "239ad442ed484e0b5493180ff8c2f8d2"
 [exercises.part04-22_list_of_stars]
 id = 306361
 checksum = "6d19315499f7a28b0b0889da3009a649"
+
+[exercises.part04-23_anagrams]
+id = 306384
+checksum = "a53b024139b4793af0353f7536790425"
+
+[exercises.part04-24_palindromes]
+id = 306377
+checksum = "42e787c35ab5153a3b153f0c373cb568"
+
+[exercises.part04-25_sum_of_positives]
+id = 306375
+checksum = "1fe14ad751d7c70de452fae05886f914"
+
+[exercises.part04-26_even_numbers]
+id = 306373
+checksum = "ff94e35d6b677477a2b1608f5e22589a"
+
+[exercises.part04-27_sum_of_lists]
+id = 306374
+checksum = "8c3e1eb7e96e15b3c1c34cbc1c1a9c8c"
+
+[exercises.part04-28_distinct_numbers]
+id = 306366
+checksum = "1b44f7e6ba7f4821566fc3cd764d75fd"
+
+[exercises.part04-29_length_of_longest]
+id = 306352
+checksum = "f4ca93249d4d9b09252c6f047921f2d0"
+
+[exercises.part04-30_shortest_in_list]
+id = 306365
+checksum = "9a218c3de1ccf93a87d1784f188e3d1b"
+
+[exercises.part04-31_all_longest_in_list]
+id = 306359
+checksum = "43d2fd961e454effb6d300a8935647e9"
+
+[exercises.part04-32_integers_to_strings]
+id = 306354
+checksum = "6d55e564701bef4da6bbac21b55fe2e5"
+
+[exercises.part04-33_everything_reversed]
+id = 306371
+checksum = "573528e2be2c723f95960a10709a81d6"

@@ -1,0 +1,5 @@
+def range_function(my_list:list):
+    for i in range(-len(my_list),len(my_list)+1):
+        if i == 0:
+            continue
+        print(my_list[i])
